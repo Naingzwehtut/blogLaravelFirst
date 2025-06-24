@@ -1,4 +1,4 @@
-@extends('layouts.wrapper', ['title' => 'My personal blog'])
+@extends('layouts.wrapper', ['title' => 'Technical Blog'])
 
 @section('content')
     <div class="container-lg">

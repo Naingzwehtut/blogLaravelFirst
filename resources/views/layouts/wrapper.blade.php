@@ -19,11 +19,11 @@
 
 <body class="d-flex flex-column min-vh-100">
 
-        @include('layouts.wrapper._navbar')
+    @include('layouts.wrapper._navbar')
 
-        <main>
-                @yield('content')
-        </main>
+    <main>
+        @yield('content')
+    </main>
 
         @include('layouts.wrapper._footer')
 

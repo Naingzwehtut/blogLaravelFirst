@@ -22,7 +22,7 @@
     <!-- Featured Image -->
     <div class="row">
         <div class="col-lg-10 mx-auto">
-            <img src="{{ $post->main_image }}" alt="featured image" class="img-fluid w-100 rounded mb-5">
+            <img src="{{ $post->main_image }}" alt="featured image" class="img-fluid w-100 h-10 rounded mb-5"  style="height: 400px; object-fit: cover;">
         </div>
     </div>
 

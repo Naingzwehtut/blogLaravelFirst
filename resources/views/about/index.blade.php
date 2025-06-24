@@ -19,14 +19,12 @@
 
                         <!-- Author Bio -->
                         <p class="text-muted text-center mb-4">
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-                            voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat
-                            non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                            Hi! I'm a passionate web developer and tech enthusiast who loves building modern, responsive websites and exploring the latest in cybersecurity, programming, and backend development. I enjoy sharing what I learn through easy-to-understand tutorials and technical articles. Whether you're just starting out or looking to deepen your knowledge, I hope this blog helps you grow in your tech journey.
                         </p>
                     </div>
                 </div>
             </div>
         </div>
+
+
 @endsection

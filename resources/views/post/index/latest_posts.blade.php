@@ -11,7 +11,7 @@
 
         <!-- Featured Post -->
         <div class="p-4 p-md-5 mb-4 rounded text-body-emphasis bg-body-secondary">
-            <div class="col-lg-6 px-0">
+            <div class="col-lg-0 px-0">
                 <h1 class="fst-italic">
                     <a class="blog-header-logo text-body-emphasis text-decoration-none"
                         href="{{ route('post.show', $featuredPost->id) }}"
@@ -123,7 +123,7 @@
     .pagination .page-item {
         margin-right: 8px;
     }
-    
+
     .pagination .page-item:last-child {
         margin-right: 0;
     }

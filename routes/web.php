@@ -19,7 +19,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', [PostController::class, 'showHomepage'])->name('main.index');
 
-Auth::routes(['verify' => false]);
+Auth::routes(['verify' => true]);
 
 Route::prefix('contacts')->group(function () {
     Route::get('/', [ContactsController::class, 'showContacts'])

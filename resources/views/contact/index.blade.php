@@ -16,26 +16,26 @@
                         <!-- Email -->
                         <div class="d-flex align-items-center gap-3 mb-4">
                             <i class="bi bi-envelope fs-4 text-muted"></i>
-                            <p class="mb-0"><a href="mailto:mail@gmail.com" class="text-decoration-none">mail@gmail.com</a>
+                            <p class="mb-0"><a href="mailto:mail@gmail.com" class="text-decoration-none">naingzwehtut123@gmail.com</a>
                             </p>
                         </div>
 
                         <!-- Telegram -->
                         <div class="d-flex align-items-center gap-3 mb-4">
                             <i class="bi bi-telegram fs-4 text-muted"></i>
-                            <p class="mb-0"><a href="#" class="text-decoration-none">Telegram</a></p>
+                            <p class="mb-0"><a href="https://t.me/naingzwehtut" class="text-decoration-none">t.me/naingzwehtut</a></p>
                         </div>
 
                         <!-- VK -->
                         <div class="d-flex align-items-center gap-3 mb-4">
                             <i class="bi bi-people fs-4 text-muted"></i>
-                            <p class="mb-0"><a href="#" class="text-decoration-none">VK</a></p>
+                            <p class="mb-0"><a href="https://vk.com/id875770437" class="text-decoration-none">VK</a></p>
                         </div>
 
                         <!-- WhatsApp -->
                         <div class="d-flex align-items-center gap-3 mb-4">
                             <i class="bi bi-whatsapp fs-4 text-muted"></i>
-                            <p class="mb-0"><a href="#" class="text-decoration-none">WhatsApp</a></p>
+                            <p class="mb-0"><a href="#" class="text-decoration-none">0979624618</a></p>
                         </div>
                     </div>
                 </div>

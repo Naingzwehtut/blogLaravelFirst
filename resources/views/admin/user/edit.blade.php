@@ -24,9 +24,9 @@
                             @method('patch')
                             <div class="card-body pl-0">
                                 <div class="form-group">
-                                    <label>Введите имя пользователя:</label>
+                                    <label>Enter a username:</label>
                                     <input type="text" class="form-control" name="name"
-                                           placeholder="Имя пользователя" value="{{ $user->name }}">
+                                           placeholder="Username" value="{{ $user->name }}">
                                     @error('name')
                                     <div class="text-danger">Это поле необходимо заполнить</div>
                                     @enderror
