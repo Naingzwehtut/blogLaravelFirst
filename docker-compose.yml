@@ -16,7 +16,7 @@ services:
             - app-network
 
     db:
-        image: mysql:9.1
+        image: mysql:8.0
         container_name: larajournal-db
         restart: unless-stopped
         environment:
